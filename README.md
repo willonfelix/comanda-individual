@@ -49,3 +49,17 @@ python3 -m http.server 8000
 
 # opção 2: Node (npx)
 npx serve .
+
+Depois, abra http://localhost:8000 no navegador.
+
+.
+├── index.html
+├── manifest.json      # opcional, para PWA
+├── sw.js              # opcional, para Service Worker
+└── icon-192.png       # opcional, ícone do app
+
+# Observações
+
+    Os dados ficam salvos apenas no navegador/dispositivo atual (não há backend).
+    A exportação/importação JSON ajuda a fazer backup ou mover dados entre dispositivos.
+    O histórico mantém até 50 contas fechadas.
